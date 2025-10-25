@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="assets/css/animate.min.css" media="all">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="assets/css/main.min.css" media="all">
+    <link rel="stylesheet" href="assets/css/dashboard.min.css" media="all">
     <script src="assets/js/jquery-3.7.1.min.js"></script>
     <link rel="icon" href="assets/img/favicon.svg">
     <link rel="apple-touch-icon" href="assets/img/favicon.png">
@@ -27,6 +28,18 @@
             </a>
             <div class="menu-account-btn close"></div>
         </div>
+        <div class="account-nav-list">
+            <span class="body-12mu">Выберите сервер</span>
+            <form action="#">
+                <div class="custom-select">
+                    <select class="form-input">
+                        <option value="1" selected>SEASON 2 (NEW)</option>
+                        <option value="2">SEASON 1</option>
+                    </select>
+                </div>
+            </form>
+        </div>
+        <div class="account-nav-devider"></div>
         <div class="account-nav-list">
             <span class="body-12mu">личный кабинет</span>
             <a href="#" class="account-nav-list-item active">
@@ -55,7 +68,7 @@
                 </div>
             </div>
             <a href="#" class="account-nav-list-item">
-                <img src="assets/img/nav-icon5.svg" class="svg" alt="">
+                <img src="assets/img/nav-icon5.svg" class="svg" alt="B">
                 <p class="body-16mp">Поддержка</p>
             </a>
         </div>
@@ -122,7 +135,7 @@
                 <p class="h5">Игровые аккаунты</p>
                 <div class="main-btn body-14mu create-btn">Создать аккаунт</div>
             </div>
-            <div class="account-table">
+            <div class="account-table account-table_main">
                 <div class="account-table-item account-table-item_head">
                     <div class="account-table-item-inner">
                         <span class="body-14mu">Логин</span>
@@ -131,7 +144,7 @@
                         <span class="body-14mu">дата регистрации</span>
                     </div>
                     <div class="account-table-item-inner">
-                        <span class="body-14mu">действия</span>
+                        <span class="body-14mu"></span>
                     </div>
                 </div>
                 <div class="account-table-item">
@@ -142,7 +155,15 @@
                         <p class="body-16rp">23 октября 2024, 20:54:33</p>
                     </div>
                     <div class="account-table-item-inner">
-                        <div class="primary-btn body-14mu change-btn" data-login="MFlogin">Изменить пароль</div>
+                        <div class="settings-btn">
+                            <img src="assets/img/settings-filed.svg" class="svg" alt="">
+                        </div>
+                        <div class="settings-wrap">
+                            <div class="settings-wrap__inner body-16rp">
+                                <div class="settings-wrap__link change-btn" data-login="MFlogin">Изменить пароль</div>
+                                <div class="settings-wrap__link" data-login="MFlogin">Удалить</div>
+                            </div>
+                        </div>
                     </div>
                 </div>
                 <div class="account-table-item">
@@ -153,7 +174,15 @@
                         <p class="body-16rp">23 октября 2024, 20:54:33</p>
                     </div>
                     <div class="account-table-item-inner">
-                        <div class="primary-btn body-14mu change-btn" data-login="SAlogin2">Изменить пароль</div>
+                        <div class="settings-btn">
+                            <img src="assets/img/settings-filed.svg" class="svg" alt="">
+                        </div>
+                        <div class="settings-wrap">
+                            <div class="settings-wrap__inner body-16rp">
+                                <div class="settings-wrap__link change-btn" data-login="SAlogin2">Изменить пароль</div>
+                                <div class="settings-wrap__link" data-login="MFlogin">Удалить</div>
+                            </div>
+                        </div>
                     </div>
                 </div>
                 <div class="account-table-item">
@@ -164,7 +193,15 @@
                         <p class="body-16rp">23 октября 2024, 20:54:33</p>
                     </div>
                     <div class="account-table-item-inner">
-                        <div class="primary-btn body-14mu change-btn" data-login="MFlogin">Изменить пароль</div>
+                        <div class="settings-btn">
+                            <img src="assets/img/settings-filed.svg" class="svg" alt="">
+                        </div>
+                        <div class="settings-wrap">
+                            <div class="settings-wrap__inner body-16rp">
+                                <div class="settings-wrap__link change-btn" data-login="MFlogin">Изменить пароль</div>
+                                <div class="settings-wrap__link" data-login="MFlogin">Удалить</div>
+                            </div>
+                        </div>
                     </div>
                 </div>
                 <div class="account-table-item">
@@ -175,7 +212,15 @@
                         <p class="body-16rp">23 октября 2024, 20:54:33</p>
                     </div>
                     <div class="account-table-item-inner">
-                        <div class="primary-btn body-14mu change-btn" data-login="SAlogin2">Изменить пароль</div>
+                        <div class="settings-btn">
+                            <img src="assets/img/settings-filed.svg" class="svg" alt="">
+                        </div>
+                        <div class="settings-wrap">
+                            <div class="settings-wrap__inner body-16rp">
+                                <div class="settings-wrap__link change-btn" data-login="SAlogin2">Изменить пароль</div>
+                                <div class="settings-wrap__link" data-login="MFlogin">Удалить</div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>

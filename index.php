@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="assets/css/animate.min.css" media="all">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="assets/css/main.min.css" media="all">
+    <link rel="stylesheet" href="assets/css/dashboard.min.css" media="all">
     <script src="assets/js/jquery-3.7.1.min.js"></script>
     <link rel="icon" href="assets/img/favicon.svg">
     <link rel="apple-touch-icon" href="assets/img/favicon.png">
@@ -22,55 +23,57 @@
 
     <main>
       <script>
-          // jQuery(document).ready(function($) {
-          //   function num_word(value, words){  
-          //     value = Math.abs(value) % 100; 
-          //     var num = value % 10;
-          //     if(value > 10 && value < 20) return words[2]; 
-          //     if(num > 1 && num < 5) return words[1];
-          //     if(num == 1) return words[0]; 
-          //     return words[2];
-          //   }
+          jQuery(document).ready(function($) {
+            function num_word(value, words){  
+              value = Math.abs(value) % 100; 
+              var num = value % 10;
+              if(value > 10 && value < 20) return words[2]; 
+              if(num > 1 && num < 5) return words[1];
+              if(num == 1) return words[0]; 
+              return words[2];
+            }
 
-          //   function timer() {
-          //     var currentDate = new Date();
-          //     var secondsLeft = Math.floor((endDate - currentDate) / 1000);
-          //     var days = Math.floor(secondsLeft / (24 * 60 * 60));
-          //     var hours = Math.floor((secondsLeft % (24 * 60 * 60)) / (60 * 60));
-          //     var minutes = Math.floor((secondsLeft % (60 * 60)) / 60);
+            function timer() {
+              var currentDate = new Date();
+              var secondsLeft = Math.floor((endDate - currentDate) / 1000);
+              var days = Math.floor(secondsLeft / (24 * 60 * 60));
+              var hours = Math.floor((secondsLeft % (24 * 60 * 60)) / (60 * 60));
+              var minutes = Math.floor((secondsLeft % (60 * 60)) / 60);
 
               
-          //     $(".hero-timer .days-text").text(num_word(days, ['день', 'дня', 'дней']));
-          //     $(".hero-timer .hours-text").text(num_word(hours, ['час', 'часа', 'часов']));
-          //     $(".hero-timer .minutes-text").text(num_word(minutes, ['минута', 'минуты', 'минут']));
+              $(".hero-timer .days-text").text(num_word(days, ['день', 'дня', 'дней']));
+              $(".hero-timer .hours-text").text(num_word(hours, ['час', 'часа', 'часов']));
+              $(".hero-timer .minutes-text").text(num_word(minutes, ['минута', 'минуты', 'минут']));
 
-          //     if(days < 10) {
-          //       days = "0" + days;
-          //     }
+              if(days < 10) {
+                days = "0" + days;
+              }
 
-          //     if(hours < 10) {
-          //       hours = "0" + hours;
-          //     }
+              if(hours < 10) {
+                hours = "0" + hours;
+              }
 
-          //     if(minutes < 10) {
-          //       minutes = "0" + minutes;
-          //     }
+              if(minutes < 10) {
+                minutes = "0" + minutes;
+              }
 
-          //     $(".hero-timer .days").text(days);
-          //     $(".hero-timer .hours").text(hours);
-          //     $(".hero-timer .minutes").text(minutes);
-          //   }
+              $(".hero-timer .days").text(days);
+              $(".hero-timer .hours").text(hours);
+              $(".hero-timer .minutes").text(minutes);
+            }
 
-          //   var endDate = new Date(2025, 1, 10);
-          //   timer();
-          //   setInterval(timer(), 1000);
-          // });
+            var endDate = new Date(2025, 6, 20);
+            timer();
+            setInterval(timer(), 1000);
+          });
         </script>
         <div class="hero-box">
             <section class="hero">
                 <picture class="hero-bgbefore">
-                    <source srcset="assets/img/bg-m.webp" media="(max-width: 768px)" >
-                    <source srcset="assets/img/bgbefore.webp">
+                    <!-- <source srcset="assets/img/bg-m.webp" media="(max-width: 768px)" >
+                    <source srcset="assets/img/bgbefore.webp"> -->
+                    <source srcset="assets/img/hero-mobile.webp" media="(max-width: 768px)" >
+                    <source srcset="assets/img/hero.webp">
                     <img src="assets/img/bgbefore.png" alt="baza">
                 </picture>
                 <picture class="hero-bgafter">
@@ -84,10 +87,11 @@
                 </picture>
 
                 <div class="hero-timer">
-                    <p class="body-14mu">Открытие 11 января 2025</p>
+                    <p class="h6">Season i <span>live</span></p>
+                    <p class="h1">Season ii <span>cbt</span></p>
+                    <p class="body-14mu">Открытие сервера 20 июля 2025</p>
                     <p class="body-12mu">20:00 GMT +3</p>
-                    <a href="https://t.me/bazaproject_bot" target="_blank" class="primary-btn body-14mu">начать игру</a>
-                    <!-- <div class="hero-timer-wrap">
+                    <div class="hero-timer-wrap">
                         <div class="hero-timer-wrap-item">
                             <p class="days h4"></p>
                             <p class="days-text body-12mu"></p>
@@ -100,7 +104,17 @@
                             <p class="minutes h4"></p>
                             <p class="minutes-text body-12mu"></p>
                         </div>
-                    </div> -->
+                    </div>
+                    <a href="#" target="_blank" class="main-btn body-14mu">Регистрация</a>
+                    <div class="gift">
+                        <!-- <img src="assets/img/gift.png" alt="gift"> -->
+                        <video class="gift-img" autoplay loop muted playsinline>
+                            <source src="assets/img/gift2.webm" type="video/mp4">
+                        </video>
+                        <p class="body-14mp">Осталось 300 из 1000 стартовых подарков</p>
+                        <div class="gift-line"></div>
+                        <a href="#" class="gift-btn body-14mu">Получить</a>
+                    </div>
                 </div>
                 
                 <div class="stories">
@@ -108,9 +122,12 @@
                     <div class="stories-item"><img src="assets/img/story2.png" alt="story"></div>
                     <div class="stories-item"><img src="assets/img/story3.png" alt="story"></div>
                     <div class="stories-item"><img src="assets/img/story4.png" alt="story"></div>
+                    <div class="stories-item"><img src="assets/img/story2.png" alt="story"></div>
+                    <div class="stories-item"><img src="assets/img/story3.png" alt="story"></div>
+                    <div class="stories-item"><img src="assets/img/story4.png" alt="story"></div>
                 </div>
 
-                <a href="#" class="gift">
+                <!-- <a href="#" class="gift">
                     <img src="assets/img/chest.png" alt="chest">
                     <p class="h8">Хочешь предстартовую коробку?</p>
                     <div class="gift-line">
@@ -118,11 +135,9 @@
                         <span class="body-12mu">Осталось 1103 из 3000</span>
                     </div>
                     <div class="link body-14mu">забрать подарок</div>
-                </a>
+                </a> -->
             </section>
         </div>
-
-
 
         <div style="display: none;">
             <div class="box-modal stories-modal" id="storiesModal">
@@ -137,6 +152,20 @@
                                 <video preload="none" loop playsinline>
                                     <source src="assets/img/story1-big.mp4" type="video/mp4">
                                 </video>
+                            </div>
+                            <div class="swiper-slide stories-swiper-slide">
+                                <video preload="none" loop playsinline>
+                                  <source src="assets/img/story2-big.mp4" type="video/mp4">
+                                </video>
+                                <a href="#" class="secondary-btn body-14mu">Подробнее</a>
+                            </div>
+                            <div class="swiper-slide stories-swiper-slide">
+                                <img loading="lazy" src="assets/img/story3-big.webp" alt="">
+                                <a href="https://discord.gg/baza" class="secondary-btn body-14mu">Подробнее</a>
+                            </div>
+                            <div class="swiper-slide stories-swiper-slide">
+                                <img loading="lazy" src="assets/img/story4-big.webp" alt="">
+                                <a href="https://t.me/bazaproject_bot" class="secondary-btn body-14mu">Подробнее</a>                              
                             </div>
                             <div class="swiper-slide stories-swiper-slide">
                                 <video preload="none" loop playsinline>
@@ -178,7 +207,7 @@
                                 </div>
                             </div>
                             <video preload="none" class="features-img" autoplay loop muted playsinline>
-                                <source src="assets/img/features1.mp4" type="video/mp4">
+                                <source src="assets/img/features-video.mp4" type="video/mp4">
                             </video>
                         </a>
                     </div>
@@ -186,15 +215,19 @@
                     data-wow-offset="300">
                         <a href="#" class="features-item">
                             <div class="h3">
-                                <p>Project Eva</p>
-                                <p class="plus-item">essence</p>
+                                <p>расскажем<br> и покажем</p>
+                                <!-- <p class="plus-item">essence</p> -->
                             </div>
-                            <span class="body-18rp">
+                            <!-- <span class="body-18rp">
                                 Испытай Essence по-новому! Вас ждет упрощенная добыча экипировки, покупку которой можно совершить за обычное внутриигровое золото, которое добывается с монстров
-                            </span>
-                            <video preload="none" class="features-img" autoplay loop muted playsinline>
-                                <source src="assets/img/features2.mp4" type="video/mp4">
+                            </span> -->
+                            <video preload="none" class="features-img" autoplay="" loop="" muted="" playsinline="">
+                                <source src="assets/img/features3.mp4" type="video/mp4">
                             </video>
+                            <div class="video-link">
+                                скоро
+                                <img src="assets/img/play.svg" alt="" class="svg">
+                            </div>
                         </a>
                     </div>
                     <div class="features-item-wrap wow newFadeInUp animated" data-wow-duration="1s"
@@ -213,11 +246,11 @@
                     <div class="features-item-wrap wow newFadeInUp animated" data-wow-duration="1s"
                     data-wow-offset="300">
                         <div class="features-item steps-btn">
-                            <p class="h4">продуманная Экономика</p>
+                            <p class="h4">максимально<br>френдли</p>
                             <span class="body-18rp">
-                                Система для оценки силы персонажа: чем мощнее персонаж, тем выше его BAZA SCORE
+                                Продумали всё до мелочей, чтобы ты мог комфортно играть с любыми финансовыми вложениями или без них.
                             </span>
-                            <div class="primary-btn body-14mu">этапы</div>
+                            <div class="primary-btn body-14mu">Лимиты</div>
                             <picture preload="none" class="features-img">
                                 <source srcset="assets/img/features4.webp">
                                 <img src="assets/img/features4.png" alt="">
@@ -226,16 +259,32 @@
                     </div>
                     <div class="features-item-wrap wow newFadeInUp animated" data-wow-duration="1s"
                     data-wow-offset="300">
-                        <a href="#" class="features-item">
-                            <p class="h3">система<br> дивизионов<br> кланов</p>
-                            <video preload="none" class="features-img" autoplay loop muted playsinline>
-                                <source src="assets/img/features5.mp4" type="video/mp4">
+                        <a href="https://ba-za.gg/wiki" class="features-item">
+                            <div class="h3">
+                                <p>Project Wolf</p> <p class="plus-item">essence</p>
+                            </div>
+                            <span class="body-18rp"> Лучшие решения Эссенц фришардов с элементами экономики и фишками Волка  —  всё это в одном концепте!
+                            </span>
+                            <video preload="none" class="features-img" autoplay="" loop="" muted="" playsinline="">
+                                <source src="assets/img/features_wolf.mp4" type="video/mp4">
                             </video>
                         </a>
                     </div>
                 </div>
             </div>
         </section>
+        <div style="display: none;">
+            <div class="box-modal video-modal" id="videoModal">
+                <div class="video-modal-wrap">
+                    <div class="arcticmodal-close video-modal-close">
+                        <img src="assets/img/close.svg" alt="svg" class="svg">
+                        <span class="body-14mu">закрыть</span>
+                    </div>
+                    <iframe width="1120" height="630" src="https://www.youtube.com/embed/5F761Hhfdxg?si=KASr1fmVujVCyxGa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="modal-overlay arcticmodal-close"></div>
+            </div>
+        </div>
 
         <div style="display: none;">
             <div class="box-modal steps-modal" id="stepsModal">
@@ -499,6 +548,26 @@
             </div>
         </div>
 
+        
+        <section class="banner">
+            <picture class="banner-bgbefore">
+                <source loading="lazy" srcset="assets/img/banner6.webp">
+                <img loading="lazy" src="assets/img/banner-new.png" alt="baza">
+            </picture>
+            <!-- <picture class="banner-bgafter">
+                <source loading="lazy" srcset="assets/img/banner2.webp">
+                <img loading="lazy" src="assets/img/banner2.png" alt="baza">
+            </picture> -->
+            <canvas id="canvas"></canvas>
+            <div class="container">
+                <p class="h1">новый класс<br>rose vain</p>
+                <div class="btns">
+                    <a href="#" class="main-btn body-14mu">регистрация</a>
+                    <a href="#" class="primary-btn body-14mu">Скачать файлы</a>
+                </div>
+            </div>
+        </section>
+
         <section class="minuses">
             <div class="minuses-bg"></div>
             <div class="container">
@@ -555,21 +624,57 @@
             </div>
         </section>
 
-        <section class="banner">
-            <picture class="banner-bgbefore">
-                <source loading="lazy" srcset="assets/img/banner.webp">
-                <img loading="lazy" src="assets/img/banner.png" alt="baza">
-            </picture>
-            <picture class="banner-bgafter">
-                <source loading="lazy" srcset="assets/img/banner2.webp">
-                <img loading="lazy" src="assets/img/banner2.png" alt="baza">
-            </picture>
-            <canvas id="canvas"></canvas>
+        <section class="who">
             <div class="container">
-                <p class="h1">Погрузись в атмосферу project eva</p>
-                <div class="btns">
-                    <a href="#" class="main-btn body-14mu">регистрация</a>
-                    <a href="#" class="primary-btn body-14mu">Скачать файлы</a>
+                <div class="who-line who-line_big">
+                    <div class="who-line__current"></div>
+                </div>
+                <p class="h2">кто идет играть?</p>
+                <div class="who-line">
+                    <div class="who-line__current"></div>
+                </div>
+                <div class="swiper who__swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide h3">puprle</div>
+                        <div class="swiper-slide h3">aden</div>
+                        <div class="swiper-slide h3">clanname</div>
+                        <div class="swiper-slide h3">aden</div>
+                        <div class="swiper-slide h3">longnameclan</div>
+                        <div class="swiper-slide h3">masters</div>
+                        <div class="swiper-slide h3">thevip</div>
+                        <div class="swiper-slide h3">soprano</div>
+                        <div class="swiper-slide h3">blackwhite</div>
+                        <div class="swiper-slide h3">puprle</div>
+                        <div class="swiper-slide h3">aden</div>
+                        <div class="swiper-slide h3">clanname</div>
+                        <div class="swiper-slide h3">aden</div>
+                        <div class="swiper-slide h3">longnameclan</div>
+                        <div class="swiper-slide h3">masters</div>
+                        <div class="swiper-slide h3">thevip</div>
+                        <div class="swiper-slide h3">soprano</div>
+                        <div class="swiper-slide h3">blackwhite</div>
+                        <div class="swiper-slide h3">puprle</div>
+                        <div class="swiper-slide h3">aden</div>
+                        <div class="swiper-slide h3">clanname</div>
+                        <div class="swiper-slide h3">aden</div>
+                        <div class="swiper-slide h3">longnameclan</div>
+                        <div class="swiper-slide h3">masters</div>
+                        <div class="swiper-slide h3">thevip</div>
+                        <div class="swiper-slide h3">soprano</div>
+                        <div class="swiper-slide h3">blackwhite</div>
+                        <div class="swiper-slide h3">puprle</div>
+                        <div class="swiper-slide h3">aden</div>
+                        <div class="swiper-slide h3">clanname</div>
+                        <div class="swiper-slide h3">aden</div>
+                        <div class="swiper-slide h3">longnameclan</div>
+                        <div class="swiper-slide h3">masters</div>
+                        <div class="swiper-slide h3">thevip</div>
+                        <div class="swiper-slide h3">soprano</div>
+                        <div class="swiper-slide h3">blackwhite</div>
+                    </div>
+                </div>
+                <div class="who-line who-line_big">
+                    <div class="who-line__current"></div>
                 </div>
             </div>
         </section>
@@ -747,11 +852,11 @@
 
         <section class="contacts">
             <picture class="contacts-bg">
-                <source loading="lazy" srcset="assets/img/socials.webp">
+                <source loading="lazy" srcset="assets/img/socials2.webp">
                 <img loading="lazy" src="assets/img/socials.png" alt="baza">
             </picture>
             <div class="container">
-                <p class="h2">вступай в ряды<br> нашего сообщества</p>
+                <p class="h2">стань частью<br> нашего сообщества</p>
                 <div class="socials">
                     <a href="#" class="socials-item">
                         <img src="assets/img/ds.svg">
@@ -806,21 +911,18 @@
         </div>
         <div class="footer-mid">
             <div class="footer-mid-partners">
-                <div class="footer-mid-partners-item hover">
-                    <img src="assets/img/visa.svg" class="svg">
-                </div>
-                <div class="footer-mid-partners-item hover">
-                    <img src="assets/img/mc.svg" class="svg">
-                </div>
-                <div class="footer-mid-partners-item hover">
-                    <img src="assets/img/mir.svg" class="svg">
-                </div>
-                <div class="footer-mid-partners-item hover">
-                    <img src="assets/img/bitcoin.svg" class="svg">
-                </div>
-                <div class="footer-mid-partners-item hover">
-                    <img src="assets/img/sbp.svg" class="svg">
-                </div>
+                <a href="#" class="footer-mid-partners-item">
+                    <img src="assets/img/trovo.svg" class="svg">
+                </a>
+                <a href="#" class="footer-mid-partners-item">
+                    <img src="assets/img/instagram.svg" class="svg">
+                </a>
+                <a href="#" class="footer-mid-partners-item">
+                    <img src="assets/img/tiktok.svg" class="svg">
+                </a>
+                <a href="#" class="footer-mid-partners-item">
+                    <img src="assets/img/youtube.svg" class="svg">
+                </a>
             </div>
             <p class="body-14m">HONKONG TANG DYNASTY INDUSTRY TRADE LIMITED.<br> Company Registration No. : 2658020</p>
         </div>

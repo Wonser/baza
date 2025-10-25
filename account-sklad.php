@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="assets/css/animate.min.css" media="all">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="assets/css/main.min.css" media="all">
+    <link rel="stylesheet" href="assets/css/dashboard.min.css" media="all">
     <script src="assets/js/jquery-3.7.1.min.js"></script>
     <link rel="icon" href="assets/img/favicon.svg">
     <link rel="apple-touch-icon" href="assets/img/favicon.png">
@@ -27,6 +28,18 @@
             </a>
             <div class="menu-account-btn close"></div>
         </div>
+        <div class="account-nav-list">
+            <span class="body-12mu">Выберите сервер</span>
+            <form action="#">
+                <div class="custom-select">
+                    <select class="form-input">
+                        <option value="1" selected>SEASON 2 (NEW)</option>
+                        <option value="2">SEASON 1</option>
+                    </select>
+                </div>
+            </form>
+        </div>
+        <div class="account-nav-devider"></div>
         <div class="account-nav-list">
             <span class="body-12mu">личный кабинет</span>
             <a href="#" class="account-nav-list-item">
@@ -141,7 +154,7 @@
                         <p class="body-16rp">1</p>
                     </div>
                     <div class="account-table-item-inner">
-                        <div class="primary-btn body-14mu item-btn" data-item="Название предмета">отправить</div>
+                        <div class="primary-btn body-14mu item-btn" data-item="Название предмета" data-counts="200">отправить</div>
                     </div>
                 </div>
                 <div class="account-table-item">
@@ -152,7 +165,7 @@
                         <p class="body-16rp">1</p>
                     </div>
                     <div class="account-table-item-inner">
-                        <div class="primary-btn body-14mu item-btn" data-item="Название предмета">отправить</div>
+                        <div class="primary-btn body-14mu item-btn" data-item="Название предмета" data-counts="200">отправить</div>
                     </div>
                 </div>
                 <div class="account-table-item">
@@ -163,7 +176,7 @@
                         <p class="body-16rp">1</p>
                     </div>
                     <div class="account-table-item-inner">
-                        <div class="primary-btn body-14mu item-btn" data-item="Название предмета">отправить</div>
+                        <div class="primary-btn body-14mu item-btn" data-item="Название предмета" data-counts="200">отправить</div>
                     </div>
                 </div>
                 <div class="account-table-item">
@@ -174,7 +187,7 @@
                         <p class="body-16rp">1</p>
                     </div>
                     <div class="account-table-item-inner">
-                        <div class="primary-btn body-14mu item-btn" data-item="Название предмета">отправить</div>
+                        <div class="primary-btn body-14mu item-btn" data-item="Название предмета" data-counts="200">отправить</div>
                     </div>
                 </div>
             </div>
@@ -271,6 +284,7 @@
                 <img src="assets/img/close.svg" alt="svg" class="svg">
             </div>
             <input type="hidden" name="itemName" value="">
+            <input type="hidden" name="itemCounts" value="">
             <p class="h5">Отправить предмет<br> в игру</p>
             <p class="body-18rp grey">Агатион Прочелла</p>
             <label>
@@ -283,14 +297,17 @@
                     </select>
                 </div>
             </label>
-            <label>
+            <div class="label">
                 <span class="body-12bu">Количество</span>
-                <div class="number-wrap">
-                    <input type="number" class="form-input" min="0" max="100000000" value="0"  placeholder="0">
-                    <div class="plus"></div>
-                    <div class="minus"></div>
+                <div class="count-input">
+                    <div class="number-wrap">
+                        <input type="number" class="form-input" min="0" max="3000" value="0"  placeholder="0">
+                        <div class="plus"></div>
+                        <div class="minus"></div>
+                    </div>
+                    <div class="count-all primary-btn body-12mu" data-all-counts="">Все</div>
                 </div>
-            </label>
+            </div>
             <input type="submit" value="Отправить" class="main-btn body-14mu">
         </form>
         <div class="modal-overlay arcticmodal-close"></div>

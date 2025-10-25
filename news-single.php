@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="assets/css/animate.min.css" media="all">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="assets/css/main.min.css" media="all">
+    <link rel="stylesheet" href="assets/css/dashboard.min.css" media="all">
     <script src="assets/js/jquery-3.7.1.min.js"></script>
     <link rel="icon" href="assets/img/favicon.svg">
     <link rel="apple-touch-icon" href="assets/img/favicon.png">
@@ -356,7 +357,7 @@
             </div>
         </section>
 
-        <section class="banner">
+        <section class="banner banner_animation">
             <picture class="banner-bgbefore">
                 <source loading="lazy" srcset="assets/img/banner.webp">
                 <img loading="lazy" src="assets/img/banner.png" alt="baza">
@@ -381,7 +382,7 @@
                 <img src="assets/img/socials.png" alt="baza">
             </picture>
             <div class="container">
-                <p class="h2">вступай в ряды<br> нашего сообщества</p>
+                <p class="h2">стань частью<br> нашего сообщества</p>
                 <div class="socials">
                     <a href="#" class="socials-item">
                         <img src="assets/img/ds.svg">

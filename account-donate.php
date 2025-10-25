@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="assets/css/animate.min.css" media="all">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="assets/css/main.min.css" media="all">
+    <link rel="stylesheet" href="assets/css/dashboard.min.css" media="all">
     <script src="assets/js/jquery-3.7.1.min.js"></script>
     <link rel="icon" href="assets/img/favicon.svg">
     <link rel="apple-touch-icon" href="assets/img/favicon.png">
@@ -27,6 +28,18 @@
             </a>
             <div class="menu-account-btn close"></div>
         </div>
+        <div class="account-nav-list">
+            <span class="body-12mu">Выберите сервер</span>
+            <form action="#">
+                <div class="custom-select">
+                    <select class="form-input">
+                        <option value="1" selected>SEASON 2 (NEW)</option>
+                        <option value="2">SEASON 1</option>
+                    </select>
+                </div>
+            </form>
+        </div>
+        <div class="account-nav-devider"></div>
         <div class="account-nav-list">
             <span class="body-12mu">личный кабинет</span>
             <a href="#" class="account-nav-list-item">
