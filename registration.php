@@ -51,13 +51,22 @@
                 </label>
                 <div class="form-wrap-inner">
                     <label class="checkbox-input">
-                        <input type="checkbox" value="accept">
+                        <input type="checkbox" value="accept" checked>
                         <div class="checkmark"></div>
                         <p class="body-16rp">
                             <span>Я согласен с</span>
                             <a href="#"> политикой конфиденциальности </a>
                             <span>и</span>  
                             <a href="#">условиями использования</a>
+                        </p>
+                    </label>
+                </div>
+                <div class="form-wrap-inner">
+                    <label class="checkbox-input">
+                        <input type="checkbox" value="accept">
+                        <div class="checkmark"></div>
+                        <p class="body-16rp">
+                            <span>Я согласен на получение бонус-кодов и полезной информации о сервере</span>
                         </p>
                     </label>
                 </div>

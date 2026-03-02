@@ -225,15 +225,16 @@
                 </div>
             </div>
         </div>
-        <div class="account-help">
-            <div class="account-help-icon">
-                <img src="assets/img/life-ring.svg">
+        <div class="account-help account-help1">
+            <div class="account-help__inner">
+                <p class="h3">Биржа <br>персонажей</p>
+                <p class="body-16mp">Продавай и покупай персонажей и зарабатывай реальные деньги!</p>
+                <div class="account-help__actions">
+                    <a href="#" class="main-btn body-14mu">биржа персонажей</a>
+                    <a href="#" class="primary-btn body-14mu">Как купить и продать</a>
+                </div>
             </div>
-            <p class="h6">Нужна помощь?</p>
-            <span class="body-16rp">
-                Задайте вопрос или сообщите о проблеме — наша команда поддержки свяжется с вами в кратчайшие сроки.
-            </span>
-            <a href="#" class="main-btn body-14mu">поддержка</a>
+            <img src="assets/img/dwarf.webp" alt="" class="account-help__img">
         </div>
         <span class="body-16rp">© 2024 BAZA, Powered by L2CMS</span>
     </div>

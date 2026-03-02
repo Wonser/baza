@@ -80,7 +80,7 @@
                 <img src="assets/img/web.svg" alt="web">
             </a>
             <a href="#" class="body-14mu lang">RU</a>
-            <div class="user">
+            <div class="user user_vip">
                 <img src="assets/img/avatar.png" alt="web">
             </div>
 
@@ -132,7 +132,10 @@
         </div>
         <div class="account-list">
             <div class="account-list-head">
-                <p class="h5">мой склад</p>
+                <div class="account-list-head__inner">
+                    <p class="h5">мой склад</p>
+                    <div class="primary-btn primary-btn_border body-14mu">отправить все</div>
+                </div>
             </div>
             <div class="account-table">
                 <div class="account-table-item account-table-item_head">

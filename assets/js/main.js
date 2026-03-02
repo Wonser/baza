@@ -638,12 +638,12 @@ jQuery(document).ready(function($) {
   });
 
   $('.payments-list_col').find('.payments-list-item').hide();
-  $('.pay-title').hide();
+  $('.account-payment__box_col').hide();
   $('.payments-list_filter .payments-list-item').on( 'click', function() {
       var filterValue = $(this).attr('data-filter');
       var titleValue = $(this).attr('data-title');
       $('.pay-title').text(titleValue);
-      $('.pay-title').fadeIn();
+      $('.account-payment__box_col').fadeIn();
       $('.payments-list_col').find('.payments-list-item').removeClass('show active');
       $('.payments-list_col').find(filterValue).addClass('show');
   });
@@ -941,6 +941,67 @@ if($('.banner_animation').length) {
       768: {
         spaceBetween: 64,
       },
+    }
+  });
+
+  $('.payment-btn-value').on('click', function(){
+    value = parseInt($(this).text());
+
+    $('.account-payment-inputs__input').val(value).trigger('change');
+  });
+
+  $( ".account-payment-slider" ).slider({
+    range: "min",
+    step: $( ".account-payment-slider" ).data('step'),
+    value: $('.account-payment-inputs__input').val(),
+    min: $( ".account-payment-slider" ).data('min'),
+    max: $( ".account-payment-slider" ).data('max'),
+    slide: function( event, ui ) {
+      $('.account-payment-inputs__input').val(ui.value).trigger('change');
+    }
+  }).slider("pips", {
+    rest: "label",
+    // first: "pip",
+    // last: "pip",
+  });
+
+  $( ".account-payment-inputs__input" ).on( "input change", function() {
+    $( ".account-payment-slider" ).slider( "value", $(this).val() );
+
+    if($(this).val() > $( ".account-payment-slider" ).data('max')) {
+      $(this).val($( ".account-payment-slider" ).data('max'));
+    }
+
+    if($(this).val() < $( ".account-payment-slider" ).data('min')) {
+      $(this).val($( ".account-payment-slider" ).data('min'));
+    }
+
+    $('.account-payment-bonuses-item').each(function(){
+      if($(".account-payment-inputs__input").val() >= $(this).data('sum')) {
+        $(this).addClass('active');
+      } else {
+        $(this).removeClass('active');
+      }
+    });
+  });
+
+  $('.account-payment-bonuses-item').each(function(){
+    if($(".account-payment-inputs__input").val() >= $(this).data('sum')) {
+      $(this).addClass('active');
+    } else {
+      $(this).removeClass('active');
+    }
+  });
+
+  $('.custom-select select').on('change', function(){
+    let active = $(this).find('option:selected');
+    
+
+    if(active.data('block')) {
+      $('.show-block').hide();
+      $(active.data('block')).show();
+    } else {
+      $('.show-block').hide();
     }
   });
 });
